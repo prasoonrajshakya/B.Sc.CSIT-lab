@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Bar Chart using Canvas</title>
+</head>
+<body>
+    <h2>Bar Chart</h2>
+    <canvas id="myCanvas" width="400" height="300" style="border:1px solid #000;"></canvas>
+
+    <script>
+        var canvas = document.getElementById('myCanvas');
+        var ctx = canvas.getContext('2d');
+
+        // Data for the bar chart
+        var data = [50, 120, 200, 160, 90];
+        var labels = ['Jan', 'Feb', 'Mar', 'Apr', 'May'];
+        var barWidth = 50;
+        var spacing = 20;
+        var startX = 40;
+        var baseY = 250;
+
+        // Draw axes
+        ctx.beginPath();
+        ctx.moveTo(30, 20);
+        ctx.lineTo(30, 250);
+        ctx.lineTo(380, 250);
+        ctx.stroke();
+
+        // Draw bars and labels
+        for (var i = 0; i < data.length; i++) {
+            var x = startX + i * (barWidth + spacing);
+            var y = baseY - data[i];
+
+            // Draw bar
+            ctx.fillStyle = 'steelblue';
+            ctx.fillRect(x, y, barWidth, data[i]);
+
+            // Draw label
+            ctx.fillStyle = 'black';
+            ctx.font = '12px Arial';
+            ctx.fillText(labels[i], x + 15, baseY + 20);
+            ctx.fillText(data[i], x + 15, y - 5);
+        }
+    </script>
+</body>
+</html>

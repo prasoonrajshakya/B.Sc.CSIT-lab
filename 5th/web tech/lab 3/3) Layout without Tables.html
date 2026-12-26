@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dog D. Dog</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            color: #000;
+        }
+
+        h1 {
+            font-size: 2em;
+            margin-bottom: 20px;
+        }
+
+        /* Section banners with light blue background */
+        .section-header {
+            background-color: #b0c4de;
+            color: #2b547e;
+            padding: 6px 12px;
+            font-size: 1.4em;
+            font-weight: bold;
+            margin-top: 20px;
+            margin-bottom: 15px;
+        }
+
+        /* Main content wrapper with right float for image */
+        .about-container {
+            position: relative;
+        }
+
+        .profile-img {
+            float: right;
+            width: 250px;
+            height: auto;
+            margin-left: 20px;
+            margin-bottom: 10px;
+            border: 1px solid #ccc;
+        }
+
+        .highlight-link {
+            color: #4169e1;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        /* Table for Courses section */
+        table {
+            border-collapse: collapse;
+            width: 450px;
+            margin-top: 10px;
+            font-size: 0.95em;
+        }
+
+        th, td {
+            border: 1px solid #000;
+            padding: 4px 8px;
+            text-align: left;
+        }
+
+        th {
+            font-weight: bold;
+        }
+
+        .table-subheader {
+            text-align: center;
+            font-weight: bold;
+            background-color: #f9f9f9;
+        }
+
+        .course-code {
+            color: #4169e1;
+            font-weight: bold;
+        }
+
+        .course-title {
+            color: #4169e1;
+        }
+
+        /* Form styling */
+        .pet-form {
+            margin-top: 15px;
+        }
+
+        .form-row {
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+        }
+
+        .form-row label {
+            width: 70px;
+            font-size: 0.95em;
+        }
+
+        .form-row input, .form-row select {
+            padding: 3px 6px;
+            border: 1px solid #777;
+            border-radius: 2px;
+        }
+
+        .submit-btn {
+            margin-top: 10px;
+            padding: 4px 12px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Dog D. Dog</h1>
+
+    <!-- Image floated to the right -->
+    <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?auto=format&fit=crop&w=500&q=80" 
+         alt="Golden retriever dog wearing glasses holding a chemistry beaker in a laboratory" 
+         class="profile-img">
+
+    <!-- About Section -->
+    <div class="section-header">About</div>
+    <p>Woof woof!</p>
+    <p>Hi, I'm Dog. I love <a href="#" class="highlight-link">User Interface Design</a>.</p>
+
+    <!-- Courses Section -->
+    <div class="section-header">Courses</div>
+    <p>Here are some courses I've taken:</p>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Course Number</th>
+                <th>Course Title</th>
+                <th>Semester Taken</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td colspan="3" class="table-subheader">For Credit</td>
+            </tr>
+            <tr>
+                <td class="course-code">6.813</td>
+                <td class="course-title">User Interface Design</td>
+                <td>Spring 2014</td>
+            </tr>
+            <tr>
+                <td class="course-code">6.034</td>
+                <td>Artificial Intelligence</td>
+                <td>Fall 2013</td>
+            </tr>
+            <tr>
+                <td class="course-code">6.006</td>
+                <td>Introduction to Algorithms</td>
+                <td>Fall 2013</td>
+            </tr>
+            <tr>
+                <td colspan="3" class="table-subheader">Listener</td>
+            </tr>
+            <tr>
+                <td class="course-code">6.867</td>
+                <td>Machine Learning</td>
+                <td>Fall 2013</td>
+            </tr>
+            <tr>
+                <td class="course-code">6.830</td>
+                <td>Database Systems</td>
+                <td>Fall 2012</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <!-- Interests Section -->
+    <div class="section-header">Interests</div>
+    <p>I am interested <strong>HCI</strong>, memes, and youtube videos.</p>
+
+    <!-- Submit Pet Information Section -->
+    <div class="section-header">Submit Pet Information</div>
+    <p>Would love to know what kinds of pets you 'own' (you'll never own me). Submit below!</p>
+
+    <form class="pet-form">
+        <div class="form-row">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name">
+        </div>
+        <div class="form-row">
+            <label for="phylum">Phylum:</label>
+            <input type="text" id="phylum" name="phylum">
+        </div>
+        <div class="form-row">
+            <label for="gender">Gender:</label>
+            <input type="text" id="gender" name="gender">
+        </div>
+        <div class="form-row">
+            <button type="submit" class="submit-btn">Submit</button>
+        </div>
+    </form>
+
+</body>
+</html>

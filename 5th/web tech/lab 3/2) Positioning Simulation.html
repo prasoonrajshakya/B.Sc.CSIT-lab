@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Question 2: Positioning Simulation</title>
+    <style>
+        body { font-family: sans-serif; margin: 0; }
+        
+        .container { width: 80%; margin: 20px auto; padding: 20px; border: 1px solid #ddd; }
+        
+        /* Relative positioning - moves from normal position */
+        .relative-box {
+            width: 200px; height: 200px;
+            background: #e74c3c;
+            color: white;
+            margin: 100px auto;
+            position: relative;
+            left: 50px; top: 30px;
+        }
+        
+        /* Fixed positioning - stays in viewport */
+        .fixed-box {
+            width: 150px; height: 150px;
+            background: #3498db;
+            color: white;
+            margin: 20px;
+            position: fixed;
+            top: 20px;
+            right: 30px;
+        }
+        
+        /* Absolute positioning - relative to positioned ancestor */
+        .absolute-box {
+            width: 100px; height: 100px;
+            background: #9b59b6;
+            color: white;
+            margin: 20px;
+            position: absolute;
+            bottom: 100px;
+            left: 50px;
+        }
+        
+        .content { margin-top: 800px; }
+    </style>
+</head>
+<body>
+
+    <h2>CSS Positioning Simulation</h2>
+    
+    <div class="relative-box">Relative Positioning</div>
+    <div class="fixed-box">Fixed Positioning</div>
+    <div class="absolute-box">Absolute Positioning</div>
+    
+    <div class="content">
+        <p>Main page content. Scroll to see how <code>fixed</code> stays visible.</p>
+    </div>
+
+</body>
+</html>

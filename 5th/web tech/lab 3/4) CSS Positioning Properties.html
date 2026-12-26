@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Question 4: About Section</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #edeaf8;
+            color: #333;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 900px;
+            position: relative;
+        }
+
+        /* Top Watermark & Header positioning */
+        .header-wrapper {
+            text-align: center;
+            position: relative;
+            margin-bottom: 50px;
+        }
+
+        .watermark {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -65%);
+            font-size: 5rem;
+            font-weight: 800;
+            color: transparent;
+            -webkit-text-stroke: 1px rgba(100, 80, 200, 0.2);
+            letter-spacing: 4px;
+            z-index: 1;
+            user-select: none;
+        }
+
+        .title {
+            position: relative;
+            z-index: 2;
+            font-size: 3rem;
+            font-weight: 900;
+            letter-spacing: 2px;
+            color: #000;
+        }
+
+        /* Card & Content Section Layout */
+        .content-grid {
+            display: flex;
+            gap: 40px;
+            align-items: center;
+        }
+
+        /* Left Card with Positioning */
+        .card {
+            flex: 0 0 300px;
+            background: #f7f5fd;
+            border-radius: 16px;
+            padding: 30px 25px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(140, 100, 255, 0.15);
+            position: relative;
+        }
+
+        .avatar {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin: 0 auto 20px auto;
+            display: block;
+        }
+
+        .card-text {
+            font-size: 0.88rem;
+            line-height: 1.6;
+            color: #666;
+            font-family: monospace;
+            margin-bottom: 25px;
+        }
+
+        .author-name {
+            font-weight: 700;
+            font-family: monospace;
+            font-size: 1.1rem;
+            color: #111;
+        }
+
+        .author-title {
+            font-size: 0.8rem;
+            color: #777;
+            font-family: monospace;
+            margin-top: 3px;
+        }
+
+        /* Right Content Area */
+        .details {
+            flex: 1;
+        }
+
+        .sub-greeting {
+            color: #5534eb;
+            font-family: monospace;
+            font-weight: 600;
+            font-size: 0.95rem;
+            margin-bottom: 8px;
+        }
+
+        .main-heading {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: #111;
+            font-family: monospace;
+            margin-bottom: 16px;
+        }
+
+        .description {
+            font-size: 0.92rem;
+            line-height: 1.6;
+            color: #555;
+            font-family: monospace;
+            margin-bottom: 30px;
+        }
+
+        /* Buttons */
+        .btn-group {
+            display: flex;
+            gap: 15px;
+        }
+
+        .btn {
+            padding: 12px 28px;
+            border-radius: 30px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            font-family: monospace;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn-primary {
+            background-color: #5534eb;
+            color: #ffffff;
+            border: 2px solid #5534eb;
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            color: #5534eb;
+            border: 2px solid #5534eb;
+        }
+
+        .btn:hover {
+            opacity: 0.9;
+            transform: translateY(-1px);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Title with outlined background watermark text -->
+        <div class="header-wrapper">
+            <div class="watermark">ABOUT</div>
+            <h1 class="title">ABOUT</h1>
+        </div>
+
+        <!-- Main content section -->
+        <div class="content-grid">
+            <!-- Left testimonial card -->
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=80" 
+                     alt="Amy portrait" 
+                     class="avatar">
+                <p class="card-text">
+                    Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ratione aut consectetur itaque culpa deserunt molestias asperiores a illum accusamus eum.
+                </p>
+                <div class="author-name">Tailor</div>
+                <div class="author-title">CEO of my com</div>
+            </div>
+
+            <!-- Right details section -->
+            <div class="details">
+                <div class="sub-greeting">Hi! This is AMY</div>
+                <h2 class="main-heading">Freelancer Web Designer</h2>
+                <p class="description">
+                    Lorem ipsum dolor sit, amet consectetur adipisicing elit. Voluptas laboriosam quos atque nisi dolorem, iure alias. Veritatis dolore laudantium temporibus aperiam? Deleniti fugiat commodi, sapiente placeat similique consequuntur voluptatibus necessitatibus?
+                </p>
+                <div class="btn-group">
+                    <a href="#" class="btn btn-primary">Download Resume</a>
+                    <a href="#" class="btn btn-secondary">Hire Me</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

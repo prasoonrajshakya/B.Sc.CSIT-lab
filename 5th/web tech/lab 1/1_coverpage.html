@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Web tech. Cover Page</title>
+    <style>
+      body {
+        font-family: "Times New Roman", Times, serif;
+        color: #000;
+        background: #fff;
+        margin: 0;
+        padding: 40px 0px;
+      }
+      .page {
+        width: 210mm;
+        min-height: 297mm;
+        margin: 0 auto;
+        padding: 20mm;
+        box-sizing: border-box;
+      }
+      .header {
+        display: flex;
+        align-items: stretch;
+        justify-content: space-between;
+        gap: 20px;
+      }
+      .header .col {
+        flex: 1;
+        text-align: center;
+      }
+      .header h1 {
+        font-size: 1.4rem;
+        margin: 0 0 6px;
+        letter-spacing: 1px;
+      }
+      .header p {
+        margin: 2px 0;
+        font-size: 0.95rem;
+      }
+      .divider {
+        width: 3px;
+        background: #000;
+      }
+      .logo {
+        text-align: center;
+        margin: 40px 0;
+      }
+      .logo-placeholder {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 220px;
+        height: 260px;
+        border: 2px dashed #888;
+        color: #666;
+        font-family: Arial, sans-serif;
+        font-size: 0.9rem;
+      }
+      .titles {
+        text-align: center;
+      }
+      .titles h2 {
+        margin: 18px 0;
+        font-size: 1.6rem;
+      }
+      .titles h3 {
+        margin: 14px 0;
+        font-size: 1.3rem;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 30px;
+      }
+      th,
+      td {
+        border: 1.5px solid #000;
+        padding: 8px 10px;
+        text-align: left;
+        vertical-align: middle;
+      }
+      th {
+        font-size: 1.05rem;
+      }
+      .footer {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 30px;
+      }
+      .footer-col {
+        flex: 1;
+      }
+      .footer-col h4 {
+        margin-bottom: 10px;
+        font-size: 1.1rem;
+      }
+      .footer-col p {
+        margin: 0;
+        line-height: 1.5;
+        font-size: 1rem;
+      }
+      .footer-col.right {
+        text-align: right;
+      }
+      @media (max-width: 600px) {
+        .header {
+          flex-direction: column;
+        }
+        .divider {
+          display: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="page">
+      <!-- College header -->
+      <div class="header">
+        <div class="col">
+          <h1>ST. XAVIER’S COLLEGE</h1>
+          <p>MAITIGHAR, KATHMANDU, NEPAL</p>
+          <p>Post Box :7437</p>
+          <p>Contact: 4221365,4244636</p>
+          <p>Email: ktm@sxc.edu.np</p>
+        </div>
+        <div class="divider"></div>
+        <div class="col">
+          <h1>सेन्ट जेभियर्स कलेज</h1>
+          <p>माईतीघर, काठमाडौं, नेपाल</p>
+          <p>पो.ब.नं. : ७४३७</p>
+          <p>फोन : ४२२१३६५,४२४४६३६</p>
+          <p>ईमेल : ktm@sxc.edu.np</p>
+        </div>
+      </div>
+      <br /><br /><br />
+      <!-- Logo placeholder -->
+      <div class="logo">
+        <img src="logo.png" alt="St. Xavier's College logo" width="220" />
+      </div>
+      <br>
+
+      <!-- Titles -->
+      <div class="titles">
+        <h2>DEPARTMENT OF COMPUTER SCIENCE</h2>
+        <h2>Web Technology</h2>
+        <h2>LAB ...</h2>
+        <h3>LAB TITLE<br /></h3>
+      </div><br>
+
+      <!-- Footer submission details -->
+      <div class="footer">
+        <div class="footer-col">
+          <h4>Submitted By:</h4>
+          <p>
+            Prasoon Raj Shakya<br />
+            Roll No.: 024BSCIT028
+          </p>
+        </div>
+        <div class="footer-col right">
+          <h4>Submitted To:</h4>
+          <p>
+            Mr. Sudhir Maharjan<br />
+            Department of Computer Science<br />
+            St. Xavier's College
+          </p>
+          <p>Signature: ________</p>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
