@@ -1,4 +1,3 @@
-
 import java.util.Scanner;
 
 public class hillcipher {
@@ -93,6 +92,7 @@ public class hillcipher {
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);
+        System.out.println("Prasoon Raj Shakya - 024bscit028");
 
         System.out.print("Enter plaintext: ");
         String plaintext = sc.nextLine();

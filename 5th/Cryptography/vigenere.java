@@ -7,6 +7,8 @@ public class vigenere{
 
         Scanner sc = new Scanner(System.in);
 
+        System.out.println("Prasoon Raj Shakya - 024bscit028");
+
         System.out.print("Enter plaintext: ");
         String text = sc.nextLine().toUpperCase();
 

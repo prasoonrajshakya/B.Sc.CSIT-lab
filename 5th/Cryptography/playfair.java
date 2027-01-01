@@ -7,6 +7,7 @@ public class playfair {
 
     // Generate 5x5 key matrix
     static void generateMatrix(String key) {
+        System.out.println("Prasoon Raj Shakya - 024bscit028");
 
         key = key.toUpperCase().replace('J', 'I');
 
