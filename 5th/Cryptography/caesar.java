@@ -22,7 +22,7 @@ public class caesar {
             char c = cipher.charAt(i);
 
             if(c>='a' && c<='z'){
-                result.append((char) (((c-'a'-key)%26)+'a'));
+                result.append((char) ((((c-'a'-key)%26+26)%26)+'a'));
             }else{
                 result.append(c);
             }
